@@ -22,7 +22,7 @@ const sortedProjects = projects
     const dateB = b.data.updatedDate || b.data.pubDate;
     return new Date(dateB) - new Date(dateA);
   })
-  .slice(0, 6); // limit to 6
+  .slice(0, 9); // limit to 9
 
 const sortedPosts = posts
   .sort((a, b) => {
